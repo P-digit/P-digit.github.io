@@ -1,5 +1,5 @@
 ---
-title: "4일차 · URDF로 Carter 가져오기·센서 달기·Nova Carter"
+title: "1주차 · 4일차 · URDF로 Carter 가져오기·센서 달기·Nova Carter"
 date: 2026-11-26
 description: "carter.urdf를 읽고 URDF Importer로 가져와 차동 제어기·속도 제한으로 조종하고, chassis_link에 카메라·2D 라이다를 단 뒤 센서가 이미 달린 Nova Carter와 비교했다."
 tags:
@@ -9,6 +9,7 @@ tags:
   - "Isaac-Sim"
 aliases:
   - "notes/2026-11-26-4일차-urdf로-carter-가져오기-센서-달기-nova-carter"
+  - "robotics/2026-11-26-4일차-urdf로-carter-가져오기-센서-달기-nova-carter"
 notion_id: 42447b7c-c0d4-81a5-9ae4-d03e217a3686
 ---
 
@@ -26,7 +27,7 @@ notion_id: 42447b7c-c0d4-81a5-9ae4-d03e217a3686
 - 과속 같은 물리 문제를 찾아 고친다
 - 센서와 장애물이 있는 환경을 만든다
 
-이어지는 내용: [3일차 · 로봇 조종·센서 달기·ROS 2로 데이터 보내기](https://app.notion.com/p/42447b7cc0d4813c8756c5accdd8493d)
+이어지는 내용: [1주차 · 3일차 · 로봇 조종·센서 달기·ROS 2로 데이터 보내기](https://app.notion.com/p/42447b7cc0d4813c8756c5accdd8493d)
 
 ### 핵심 개념
 
