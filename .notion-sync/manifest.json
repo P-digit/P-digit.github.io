@@ -42,6 +42,18 @@
     "42947b7c-c0d4-81a5-b902-e5eeb5b1bcc7": {
       "file": "robotics/2026-11-30-2주차-1일차-sil-hil-개념-omnigraph로-nova-carter-구동-python-스크립팅.md",
       "assets": []
+    },
+    "42947b7c-c0d4-81f3-a453-c55b21dbacbe": {
+      "file": "robotics/2026-12-01-2주차-2일차-isaac-ros-영상-분할-rosbag-→-isaac-sim-카메라sil.md",
+      "assets": []
+    },
+    "42b47b7c-c0d4-81de-ac85-ecdea6353398": {
+      "file": "robotics/2026-12-02-2주차-3일차-hilpc-두-대로-인식-자원-확인과-sdg로-팔레트잭-탐지-모델-학습.md",
+      "assets": []
+    },
+    "42b47b7c-c0d4-8171-8196-ff8811ac8a5d": {
+      "file": "robotics/2026-12-03-2주차-4일차-kit-app-streaming-usd-viewer-앱을-브라우저로-웹↔kit-메시지-컨테이너-패키징.md",
+      "assets": []
     }
   }
 }
