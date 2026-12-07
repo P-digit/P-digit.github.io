@@ -101,6 +101,11 @@ notion_id: 42447b7c-c0d4-81a5-9ae4-d03e217a3686
 
 #### 1. URDF Importer로 가져오기
 
+> [!note] 💡 **이 실습의 의미**
+> - **왜 하나:** 2·3일차에 손으로 만든 강체·충돌체·관절·드라이브·Articulation Root를 로봇 설계도(URDF) 하나로 한 번에 만든다. 이동로봇에 맞는 옵션(Moveable Base, 구동 Velocity / 수동 None)을 고르는 것이 핵심이다.
+> - **실제로는:** 로봇 회사는 보통 URDF를 함께 제공한다. 그래서 새 로봇을 시뮬레이터에 올리는 첫 작업이 거의 항상 'URDF 가져오기 → 관절·드라이브 점검'이다. (보충)
+> - **확인한 것:** URDF 링크는 Stage의 Xform으로, 관절은 joints 폴더로, 루트 링크에 Articulation Root가 붙는다. 손으로 하던 일과 1:1로 대응한다.
+
 ```bash
 source /opt/ros/jazzy/setup.bash
 ~/nvidia_dli/isaacsim/isaac-sim.sh
@@ -112,6 +117,11 @@ source /opt/ros/jazzy/setup.bash
 
 #### 2. 바닥·관절·주행 시험
 
+> [!note] 💡 **이 실습의 의미**
+> - **왜 하나:** 제어기를 달기 전에 가져온 로봇이 바닥에 제대로 서고, 관절이 설계대로 도는지 하나씩 확인한다.
+> - **실제로는:** URDF의 축 방향·부모·자식이 틀려 있는 경우가 적지 않다. 관절을 하나씩 직접 돌려 보는 스모크 테스트가 나중의 디버깅 시간을 크게 줄인다. (보충)
+> - **확인한 것:** 몸체 높이 z = 0.24(바퀴 반지름), 직진 거리도 계산과 비슷하고, 한쪽 바퀴를 멈추면 캐스터가 저절로 돌며 따라온다.
+
 1. Create > Environments > Flat Grid (바닥 + 조명), Stage의 Environment 눈 아이콘 끄기.
 1. carter Translate Z = 0.3 → Play 2초: 몸체 높이 z = 0.24 m로 바닥에 섬.
 1. joints에서 left_wheel·rear_pivot 등을 클릭해 Axis·Damping·Body 0/1 확인.
@@ -119,6 +129,11 @@ source /opt/ros/jazzy/setup.bash
 1. Play 중 left_wheel만 Target Velocity = 0 → 왼쪽으로 돌고 캐스터가 저절로 방향을 바꿈. 끝나면 두 값 0으로.
 
 #### 3. 차동 제어기와 속도 제한
+
+> [!note] 💡 **이 실습의 의미**
+> - **왜 하나:** 같은 제어기라도 로봇 크기에 맞는 값(바퀴 반지름·간격)과 속도 한계를 줘야 한다. 과속으로 휘청이는 문제를 직접 보고 고친다.
+> - **실제로는:** 실제 로봇도 모터·안전 규정에 맞춘 최대 속도·가속도 제한이 기본이다. Nav2에도 같은 성격의 velocity smoother가 있다. (보충)
+> - **확인한 것:** 제한 없이는 3초에 3.3 m를 휘청이며 방향이 크게 틀어지고, 0.5로 제한하자 1.43 m를 똑바로 갔다. 시뮬레이션이 이상할 때 물리적으로 말이 되는 입력인지 먼저 본다.
 
 Tools > Robotics > OmniGraph Controllers > Differential Controller:
 
@@ -135,6 +150,11 @@ Tools > Robotics > OmniGraph Controllers > Differential Controller:
 
 #### 4. 카메라·라이다·장애물
 
+> [!note] 💡 **이 실습의 의미**
+> - **왜 하나:** URDF에는 없는 센서를 가져온 로봇에 더한다. 링크(chassis_link)의 자식으로 넣어야 함께 움직인다는 것을 배운다.
+> - **실제로는:** 여러 회사 센서를 조합해 로봇을 만들 때도 '어느 링크에, 어느 위치·방향으로'를 정해야 TF가 맞고 데이터를 합칠 수 있다. (보충)
+> - **확인한 것:** 카메라는 '무엇이', 라이다는 '얼마나 멀리'를 알려 주고, PhysX 라이다는 충돌체 없는 물체를 못 본다.
+
 1. chassis_link 우클릭 > Create > Camera → 이름 RGB_Sensor, Translate (0.1, 0, 0.33), Orient (90, −90, 0)(2·3일차와 같은 값, 앞 +X를 봄).
 1. Stage 빈 곳 클릭 후 장애물: Cube (2, 0.6, 0.5), Cylinder (2.5, −1, 0.5), Cone (−1.5, 1.5, 0.5), Cube (0.5, −2.2, 0.5).
 1. Perspective > Cameras > RGB_Sensor / Window > Viewports > Viewport 2로 두 화면.
@@ -142,6 +162,11 @@ Tools > Robotics > OmniGraph Controllers > Differential Controller:
 1. 장애물 4개에 Rigid Body with Colliders Preset → Play, WASD로 몰며 Viewport 2와 라이다 선 확인 → Ctrl+S.
 
 #### 5. Nova Carter
+
+> [!note] 💡 **이 실습의 의미**
+> - **왜 하나:** 오늘 손으로 더한 것(센서·재질·물리 값)이 모두 들어 있는 '완성형' 에셋과 비교해, 실제 제품 수준 로봇 모델이 어떤 모습인지 본다.
+> - **실제로는:** Nova Carter는 실제 하드웨어를 옮긴 참조 로봇이라 Isaac ROS·Nav2 예제가 이 로봇을 기준으로 한다. 이후 SIL·HIL 실습도 이 로봇으로 한다.
+> - **확인한 것:** 스테레오 4쌍·어안 4·2D 라이다 2·3D 라이다 1·IMU가 달려 있고, 라이다는 충돌체 없이도 보는 RTX 방식이다.
 
 File > New → Flat Grid → Environment 눈 끄기 → Create > Robots > Nova Carter with Sensors (처음엔 에셋 다운로드로 몇 분).
 
@@ -225,3 +250,10 @@ File > New → Flat Grid → Environment 눈 끄기 → Create > Robots > Nova C
 - [ ] 미션 B: SimpleRobot·Carter·Nova Carter의 Stage 계층을 표로 비교 (링크 수·구동 관절·수동 관절·센서·Articulation Root 위치)
 - [ ] 구글 클래스룸 퀴즈
 - [ ] 다음 예습: DLI 1 통합 실습 — UR10e 로봇팔을 ROS 2 로봇 설명에서 가져오고(Static Base, Position), 그리퍼를 붙여 Variant로 만들고, 창고 장면에서 IK로 움직이기
+
+### 이날 배운 것의 의미
+
+- **손으로 만들던 로봇에서 '설계도로 가져오는' 로봇으로:** URDF 하나가 지금까지의 수작업을 대신한다는 것을 확인했다. 앞으로 어떤 로봇이든 시뮬레이터에 올리는 표준 경로다.
+- **가져온 뒤에도 사람이 할 일이 남는다:** URDF에는 센서·제어기·속도 한계가 없다. 점검(관절·바닥) → 제어기 → 제한 → 센서 순서로 더해 가는 것이 로봇 에셋을 '쓸 수 있게' 만드는 과정이다.
+- **완성형 로봇의 기준점:** Nova Carter를 보며 실제 로봇에는 여러 종류의 센서가 여러 개 달린다는 것(센서 융합)과, 라이다에도 PhysX·RTX처럼 시뮬레이션 방식이 다르다는 것을 알았다. 이후 실습의 기준 로봇이다.
+- **DLI 1 정리로 가는 다리:** 이동로봇(오늘)과 로봇팔(다음)은 Importer 옵션만 다르고 흐름은 같다. 로봇 종류가 바뀌어도 같은 절차를 쓴다는 것이 오늘의 핵심이다.
