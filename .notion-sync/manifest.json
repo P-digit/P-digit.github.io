@@ -58,6 +58,14 @@
     "42f47b7c-c0d4-8196-8106-d7d602de9a4b": {
       "file": "robotics/2026-12-04-2주차-5일차-nova-carter-ros-2-그래프-rtx-라이다-twist-구동-네임스페이스로-로봇-두-대.md",
       "assets": []
+    },
+    "42f47b7c-c0d4-81e4-a115-cbe753464f36": {
+      "file": "robotics/2026-12-07-3주차-1일차-창고-지도-로봇-두-대-nav2-simulation-interfaces-sil-자동-시험.md",
+      "assets": []
+    },
+    "43047b7c-c0d4-81fe-8d3f-e3198f3f6899": {
+      "file": "robotics/2026-12-08-3주차-2일차-isaac-for-manipulation-grasp-editor-rt-detr-검출-cumotion-pick-and-place.md",
+      "assets": []
     }
   }
 }
