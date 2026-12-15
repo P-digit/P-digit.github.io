@@ -1,3 +1,168 @@
 {
-  "pages": {}
+  "pages": {
+    "43747b7c-c0d4-81c1-9d09-ecd4ef6980c2": {
+      "file": "robotics/w1-d1-autonomous-robot-overview.md",
+      "assets": [
+        "43747b7cc0d481128406f809a5c81a29.png",
+        "43747b7cc0d48199a266f841afb2b879.png",
+        "43747b7cc0d481d6b641ef737f96baf1.png",
+        "43747b7cc0d4817480aed99a4481df27.png",
+        "43747b7cc0d481709fa8c65da400a5b9.png"
+      ]
+    },
+    "43747b7c-c0d4-8199-9443-e4e2d30f0b94": {
+      "file": "robotics/w1-d2-isaac-sim-physics-4wheel-robot.md",
+      "assets": [
+        "43747b7cc0d48153a841c172c8c83efd.png",
+        "43747b7cc0d4811da45aeb3c86907a92.png",
+        "43747b7cc0d4819882d5f7c069065d31.png",
+        "43747b7cc0d48140be0cea959007e657.png"
+      ]
+    },
+    "43747b7c-c0d4-8193-8941-d9b09fddfdd5": {
+      "file": "robotics/w1-d3-robot-control-sensors-ros2.md",
+      "assets": [
+        "43747b7cc0d481189a70c3adaf5a95e7.png",
+        "43747b7cc0d48105b74fc938f83048f7.png",
+        "43747b7cc0d481d78a7eeca51f1fbdfa.png",
+        "43747b7cc0d48124ba3cf1b976fa370e.png"
+      ]
+    },
+    "43747b7c-c0d4-81dc-ab3d-f9e8fa9367c6": {
+      "file": "robotics/w1-d4-urdf-carter-nova-carter.md",
+      "assets": [
+        "43747b7cc0d4812c8263e34e72ea7cb0.png",
+        "43747b7cc0d4816eb3e7dfa53247a823.png",
+        "43747b7cc0d4816880e4fe66f655263f.png",
+        "43747b7cc0d48182bbc6fe2fc9ecff9b.png",
+        "43747b7cc0d4811a882bfb2b8420f9ef.png"
+      ]
+    },
+    "43747b7c-c0d4-8124-9be6-d3abbc441b82": {
+      "file": "robotics/w1-d5-asset-structure-ur10e-gripper-ik.md",
+      "assets": [
+        "43747b7cc0d4811e9c20cd397a149e80.png",
+        "43747b7cc0d481f9a523d2df5fd66d52.png",
+        "43747b7cc0d4816fbe6cea9b013de7ec.png",
+        "43747b7cc0d481c0baf3c4e03ef91f18.png",
+        "43747b7cc0d48161aa17e6d907640dbc.png"
+      ]
+    },
+    "43747b7c-c0d4-817a-921d-d508ec804f81": {
+      "file": "robotics/w2-d1-sil-hil-omnigraph-python.md",
+      "assets": [
+        "43747b7cc0d481cc9014fa9e716cd1f6.png",
+        "43747b7cc0d4813e8877c688b130d54b.png",
+        "43747b7cc0d4818cbc28eea5b317f8a5.png",
+        "43747b7cc0d481078229f1b5bd36968f.png",
+        "43747b7cc0d481c7ad36eeeefa1961e3.png"
+      ]
+    },
+    "43747b7c-c0d4-8133-bd68-c0c373989460": {
+      "file": "robotics/w2-d2-isaac-ros-segmentation-sil.md",
+      "assets": [
+        "43747b7cc0d481fea602c96623e5e2ae.png",
+        "43747b7cc0d4811395cbd7a4f9620fb1.png",
+        "43747b7cc0d4816ea548db34e044b823.png",
+        "43747b7cc0d481c7b7f3d21bc84cc967.png",
+        "43747b7cc0d4816a9dc0cc08bab0a25d.png"
+      ]
+    },
+    "43747b7c-c0d4-814f-8c3a-c75dfb6febc9": {
+      "file": "robotics/w2-d3-hil-two-pcs-sdg-palletjack.md",
+      "assets": [
+        "43747b7cc0d48191a784ff9804261679.png",
+        "43747b7cc0d481379127cef29c457428.png",
+        "43747b7cc0d481219c3dd787cd634353.png",
+        "43747b7cc0d481b0a5efe7a751225fcc.png",
+        "43747b7cc0d4810ca133c692fcc226ad.png",
+        "43747b7cc0d48188a50adb90386670ce.png"
+      ]
+    },
+    "43747b7c-c0d4-8157-aa8f-da3ee70c13ee": {
+      "file": "robotics/w2-d4-kit-app-streaming.md",
+      "assets": [
+        "43747b7cc0d481eeb94acadafe7e067e.png",
+        "43747b7cc0d4815a8f2be3c965bdaf13.png",
+        "43747b7cc0d4812c9014f345d13c6d32.png",
+        "43747b7cc0d48196a60ddc52aa8546be.png",
+        "43747b7cc0d481e6b7c7f9d6e38d5900.png"
+      ]
+    },
+    "43747b7c-c0d4-81b8-b76f-c912bf4aacb0": {
+      "file": "robotics/w2-d5-nova-carter-ros2-graphs-namespace.md",
+      "assets": [
+        "43747b7cc0d481fabef3d624ffb060b4.png",
+        "43747b7cc0d4813996a7f37bbffcdb59.png",
+        "43747b7cc0d481a4b52af0db7a2af017.png",
+        "43747b7cc0d48138a585cf4c835ac57d.png",
+        "43747b7cc0d481eb971df134e54174a6.png"
+      ]
+    },
+    "43747b7c-c0d4-812d-bc1e-ef50b2a0e153": {
+      "file": "robotics/w3-d1-nav2-two-robots-sim-interfaces-sil-test.md",
+      "assets": [
+        "43747b7cc0d4819fae0dc1f6434e742d.png",
+        "43747b7cc0d481f6b1dcedb3a1c5f94c.png",
+        "43747b7cc0d4813ebd61e4f184f917c5.png",
+        "43747b7cc0d48117ab29c1fa9d9d9c3c.png",
+        "43747b7cc0d4817a9258c921447a30a5.png",
+        "43747b7cc0d481aa9b4df8a92939a49f.png"
+      ]
+    },
+    "43747b7c-c0d4-8171-988a-ebae7e1b580d": {
+      "file": "robotics/w3-d2-isaac-manipulation-grasp-cumotion.md",
+      "assets": [
+        "43747b7cc0d4813f9120ecdddf05153d.png",
+        "43747b7cc0d4811bbc2fc988e0f6c5b1.png",
+        "43747b7cc0d481db839ad8a60c628d2d.png",
+        "43747b7cc0d4810ea07ed44dc7dd3fe6.png",
+        "43747b7cc0d48149b990ec48c523c408.png"
+      ]
+    },
+    "43747b7c-c0d4-819e-a169-c8ffca7f1b1b": {
+      "file": "robotics/w3-d3-physical-ai-isaac-lab-anymal.md",
+      "assets": [
+        "43747b7cc0d481348d60e74917957efc.png",
+        "43747b7cc0d481bb836ac49b061a4b8a.png",
+        "43747b7cc0d481a3adbbf77b131ae116.png",
+        "43747b7cc0d481138752dc06f9d5800f.png",
+        "43747b7cc0d4811f84b6c8643935b389.png",
+        "43747b7cc0d481069183fdf6c319e056.png"
+      ]
+    },
+    "43747b7c-c0d4-81ba-9817-febe5a538d38": {
+      "file": "robotics/w3-d4-direct-vs-manager-pendulum-reward.md",
+      "assets": [
+        "43747b7cc0d481bca50dc0899883ee8e.png",
+        "43747b7cc0d481538f90c07cb8cb1dfc.png",
+        "43747b7cc0d48163a03beded3c06b9b8.png",
+        "43747b7cc0d481a2b4b3dd67e31c21a9.png",
+        "43747b7cc0d481b885d0d42ca6354f36.png",
+        "43747b7cc0d4817997f6ded19480005d.png"
+      ]
+    },
+    "43747b7c-c0d4-81ea-b096-e414d8a20e27": {
+      "file": "robotics/w3-d5-policy-select-real-pendulum-reality-gap.md",
+      "assets": [
+        "43747b7cc0d481c7a54cf275533317e8.png",
+        "43747b7cc0d4815f9f43d767d4c05373.png",
+        "43747b7cc0d481fd82eaea0b8b0c29a8.png",
+        "43747b7cc0d4810e955fe7a71a38f23b.png",
+        "43747b7cc0d48134bc93d0d435ee4283.png",
+        "43747b7cc0d481f3a4bef736959e7675.png"
+      ]
+    },
+    "43747b7c-c0d4-81c2-ad84-fa467dc0fabc": {
+      "file": "robotics/w4-d1-onnx-pl2m-reach.md",
+      "assets": [
+        "43747b7cc0d481e4b9e6fb66d5c5a814.png",
+        "43747b7cc0d481c8a1a1ea182af68949.png",
+        "43747b7cc0d481708189ea779044cb91.png",
+        "43747b7cc0d48156a8b2d70daa8ead1b.png",
+        "43747b7cc0d481d59fade0e0dd4f71a6.png",
+        "43747b7cc0d4811bac54c9a98aab7bc7.png"
+      ]
+    }
+  }
 }
